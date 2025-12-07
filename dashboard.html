@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Blog Dashboard</title>
+  <style>
+    body {
+      background: #0b0f1a;
+      color: white;
+      font-family: Arial;
+      margin: 0;
+    }
+
+    header {
+      background: #0d6efd;
+      padding: 20px;
+      text-align: center;
+    }
+
+    section {
+      width: 90%;
+      margin: 40px auto;
+    }
+
+    h2 {
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+
+    .posts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .post {
+      background: #11162a;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 0 10px black;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .post:hover {
+      transform: scale(1.05);
+    }
+
+    .post img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .content {
+      padding: 15px;
+    }
+
+    footer {
+      background: #05070f;
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Blog</h1>
+  <p>Thoughts • Learning • Creativity</p>
+</header>
+
+<section>
+  <h2>Latest Posts</h2>
+  <div class="posts">
+
+    <div class="post" onclick="openPost('post1')">
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643">
+      <div class="content">
+        <h3>Welcome to My Blog</h3>
+        <p>Click to explore my journey.</p>
+      </div>
+    </div>
+
+    <div class="post" onclick="openPost('post2')">
+      <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58">
+      <div class="content">
+        <h3>Web Development</h3>
+        <p>How I built this project.</p>
+      </div>
+    </div>
+
+    <div class="post" onclick="openPost('post3')">
+      <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8">
+      <div class="content">
+        <h3>College Project</h3>
+        <p>Learning by doing.</p>
+      </div>
+    </div>
+
+    <div class="post" onclick="openPost('post4')">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+      <div class="content">
+        <h3>My Growth</h3>
+        <p>Skills and experience gained.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>About This Blog</h2>
+  <p>
+    My Blog is a personal blogging website created as part of my college project.
+    It is built using Node.js, Express, HTML, CSS and JavaScript.
+    The goal of this blog is to share knowledge, learning experiences and creativity.
+  </p>
+</section>
+
+<section>
+  <h2>Categories</h2>
+  <ul>
+    <li>💻 Web Development</li>
+    <li>📚 College Projects</li>
+    <li>🚀 Learning Journey</li>
+    <li>🎨 Creativity</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2025 My Blog</p>
+  <p>Designed with ❤️ using Black & Blue Theme</p>
+</footer>
+
+<script>
+function openPost(id) {
+  window.location.href = "/post.html?id=" + id;
+}
+</script>
+
+</body>
+</html>

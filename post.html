@@ -1,0 +1,29 @@
+<script>
+const posts = {
+  post1: {
+    title: "Welcome to My Blog",
+    img: "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+    content: "Welcome to My Blog! This website is created as part of my learning journey and college project. Here I share my experiences and knowledge."
+  },
+  post2: {
+    title: "Web Development",
+    img: "https://images.unsplash.com/photo-1487014679447-9f8336841d58",
+    content: "Web development involves creating websites and web applications using HTML, CSS, JavaScript and backend technologies like Node.js."
+  },
+  post3: {
+    title: "My College Project",
+    img: "https://images.unsplash.com/photo-1501504905252-473c47e087f8",
+    content: "This project helped me understand authentication, routing, and UI design. It improved my confidence in full stack development."
+  },
+  post4: {
+    title: "My Growth Journey",
+    img: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    content: "Through continuous practice and learning, I have improved my technical skills and problem-solving abilities."
+  }
+};
+
+const id = new URLSearchParams(window.location.search).get("id");
+document.getElementById("title").innerText = posts[id].title;
+document.getElementById("content").innerText = posts[id].content;
+document.getElementById("postImg").src = posts[id].img;
+</script>
